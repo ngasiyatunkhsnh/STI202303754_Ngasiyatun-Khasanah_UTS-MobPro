@@ -1,0 +1,46 @@
+name: sti202303754_ngasiyatun_khasanah_uts_mobpro
+description: Aplikasi Flutter untuk mencatat dan mengelola event
+publish_to: 'none' # Hanya untuk proyek lokal
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icon Cupertino
+  cupertino_icons: ^1.0.5
+
+  # Untuk format tanggal
+  intl: ^0.18.0
+
+  # Penyimpanan file lokal
+  path_provider: ^2.0.14
+
+  # Path manipulation
+  path: ^1.8.0
+
+  # Video player untuk media
+  video_player: ^2.5.1
+
+  # Camera plugin (optional, untuk fitur foto)
+  camera: ^0.10.0+4
+  image_picker: ^1.0.4
+
+  # Penyimpanan preferensi lokal
+  shared_preferences: ^2.2.2 # Ganti SQLite dengan ini
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.1
+
+flutter:
+  uses-material-design: true
+
+  # Assets opsional, tidak ada warning jika belum dibuat
+  # Hanya aktif jika folder benar-benar ada
+  # assets:
+  #   - assets/images/
+  #   - assets/videos/
