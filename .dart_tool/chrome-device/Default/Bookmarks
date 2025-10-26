@@ -1,0 +1,209 @@
+{
+   "checksum": "5c09dd9a9262afd3040fd55c1a2a7d41",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13316926068632333",
+            "date_last_used": "0",
+            "guid": "078d1a10-31e6-41d6-8f75-a0ef99438caf",
+            "id": "22",
+            "name": "New tab",
+            "type": "url",
+            "url": "edge://newtab/"
+         }, {
+            "date_added": "13332897199286328",
+            "date_last_used": "13378380044160507",
+            "guid": "9f8ecb69-d5b3-45b7-892a-3242d6b16566",
+            "id": "23",
+            "name": "Gmail",
+            "type": "url",
+            "url": "https://accounts.google.com/b/0/AddMailService"
+         }, {
+            "date_added": "13332897199288256",
+            "date_last_used": "0",
+            "guid": "0a1738da-8a17-484c-a4b4-1d333f979299",
+            "id": "24",
+            "name": "YouTube",
+            "type": "url",
+            "url": "https://youtube.com/"
+         }, {
+            "date_added": "13311226467182364",
+            "date_last_used": "13360239682094808",
+            "guid": "c0d16235-e884-47f1-ac9b-96f02f262dd8",
+            "id": "25",
+            "name": "Maps",
+            "type": "url",
+            "url": "https://maps.google.com/"
+         }, {
+            "date_added": "13360239941309269",
+            "date_last_used": "0",
+            "guid": "efae5856-ec69-4429-82f8-64d589b15d67",
+            "id": "26",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Profile - Edit | Merdeka Belajar - Kampus Merdeka",
+            "type": "url",
+            "url": "https://kampusmerdeka.kemdikbud.go.id/profile/edit"
+         } ],
+         "date_added": "13405962943502124",
+         "date_last_used": "0",
+         "date_modified": "13360239941309269",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "date_added": "13351950844564327",
+            "date_last_used": "0",
+            "guid": "4460bf48-5d44-4db2-9e01-4005293c6b07",
+            "id": "6",
+            "name": "chatgpt - Penelusuran Google",
+            "type": "url",
+            "url": "https://www.google.com/search?q=chatgpt&oq=&gs_lcrp=EgZjaHJvbWUqCQgAECMYJxjqAjIJCAAQIxgnGOoCMgkIARAjGCcY6gIyCQgCECMYJxjqAjIJCAMQIxgnGOoCMgkIBBAjGCcY6gIyCQgFECMYJxjqAjIJCAYQIxgnGOoCMgkIBxAjGCcY6gLSAQkxMzQzajBqMTWoAgiwAgE&sourceid=chrome&ie=UTF-8"
+         }, {
+            "children": [ {
+               "children": [ {
+                  "date_added": "13352120475367311",
+                  "date_last_used": "0",
+                  "guid": "f462d8b7-510a-4f41-8e39-3f6ab4403a7b",
+                  "id": "9",
+                  "name": "",
+                  "type": "url",
+                  "url": "https://youtube.com/"
+               }, {
+                  "date_added": "13352120475374603",
+                  "date_last_used": "0",
+                  "guid": "d7eceaee-2760-4b39-ac6b-8d5cf9aec25b",
+                  "id": "10",
+                  "name": "",
+                  "type": "url",
+                  "url": "https://facebook.com/"
+               }, {
+                  "date_added": "13352120475395072",
+                  "date_last_used": "0",
+                  "guid": "5476e650-8118-44d5-aea0-2eb920b18f05",
+                  "id": "11",
+                  "name": "",
+                  "type": "url",
+                  "url": "https://instagram.com/"
+               }, {
+                  "date_added": "13352120475407094",
+                  "date_last_used": "0",
+                  "guid": "44100533-e68b-4c44-b15d-a064d1700479",
+                  "id": "12",
+                  "name": "",
+                  "type": "url",
+                  "url": "https://tiktok.com/"
+               }, {
+                  "date_added": "13352120475413487",
+                  "date_last_used": "0",
+                  "guid": "073be20c-69b1-46ca-a7e3-dc1cd72a3f83",
+                  "id": "13",
+                  "name": "",
+                  "type": "url",
+                  "url": "https://linkedin.com/"
+               }, {
+                  "date_added": "13352120475428155",
+                  "date_last_used": "0",
+                  "guid": "ce85a3a3-7b37-49ee-9fa5-63c4da5a346c",
+                  "id": "14",
+                  "name": "",
+                  "type": "url",
+                  "url": "https://zoom.us/"
+               }, {
+                  "date_added": "13352120475439222",
+                  "date_last_used": "0",
+                  "guid": "b5c9ae11-2903-4266-9cae-340df6171391",
+                  "id": "15",
+                  "name": "",
+                  "type": "url",
+                  "url": "https://whatsapp.com/"
+               }, {
+                  "date_added": "13352120956442993",
+                  "date_last_used": "0",
+                  "guid": "dc951433-1196-4f74-a872-61f4b1316b5e",
+                  "id": "16",
+                  "name": "chat GPT",
+                  "type": "url",
+                  "url": "https://chat.openai.com/"
+               }, {
+                  "date_added": "13352191675997580",
+                  "date_last_used": "0",
+                  "guid": "446a5b24-a1e9-460a-88c7-43522519a808",
+                  "id": "17",
+                  "name": "github",
+                  "type": "url",
+                  "url": "https://github.com/muhamadnanda/goride"
+               }, {
+                  "date_added": "13352603955035612",
+                  "date_last_used": "0",
+                  "guid": "cca79861-e213-4ff3-98a5-65f48ace6db6",
+                  "id": "18",
+                  "name": "Canva",
+                  "type": "url",
+                  "url": "https://www.canva.com/"
+               }, {
+                  "date_added": "13352604442991403",
+                  "date_last_used": "0",
+                  "guid": "b1c335c2-7c52-44ee-a001-b81b95709a94",
+                  "id": "19",
+                  "name": "AuraTail",
+                  "type": "url",
+                  "url": "https://auratail.com/"
+               }, {
+                  "date_added": "13353418289165063",
+                  "date_last_used": "0",
+                  "guid": "64244373-cbee-46b4-8b9f-29a68ef60d1d",
+                  "id": "20",
+                  "name": "tailwindcss",
+                  "type": "url",
+                  "url": "https://tailwindcss.com/"
+               }, {
+                  "date_added": "13352603718568375",
+                  "date_last_used": "0",
+                  "guid": "46b4b545-7d08-4cc4-ae44-2bd457f4b3de",
+                  "id": "21",
+                  "name": "WA WEB",
+                  "type": "url",
+                  "url": "https://web.whatsapp.com/"
+               } ],
+               "date_added": "13353771915737569",
+               "date_last_used": "0",
+               "date_modified": "13353771915737569",
+               "guid": "c8e5f690-6a8f-4767-b12a-90d08095475a",
+               "id": "8",
+               "name": "Bookmarks",
+               "type": "folder"
+            } ],
+            "date_added": "13353771915737458",
+            "date_last_used": "0",
+            "date_modified": "13353771915737458",
+            "guid": "31b20463-6b61-4235-b89a-a6edca0f8e41",
+            "id": "7",
+            "name": "Homey",
+            "type": "folder"
+         } ],
+         "date_added": "13405962943502124",
+         "date_last_used": "0",
+         "date_modified": "13351950844564327",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13405962943502124",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}
